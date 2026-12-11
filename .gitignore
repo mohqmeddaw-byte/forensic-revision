@@ -1,0 +1,5 @@
+data_*.py
+build.py
+gen_pics.py
+sections.json
+__pycache__/
