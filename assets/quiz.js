@@ -71,10 +71,10 @@
   if(sh) sh.onclick=function(){ window.__shuffle=!window.__shuffle; sh.textContent=window.__shuffle?'خلط الأسئلة: شغال':'خلط الأسئلة: مقفول'; build(); };
   var ra=document.getElementById('revealAll');
   if(ra) ra.onclick=function(){
-    var all=document.querySelectorAll('details.blk');
+    var all=document.querySelectorAll('details.det');
     var open=all[0]&&all[0].hasAttribute('open');
     Array.prototype.forEach.call(all,function(d){ if(open) d.removeAttribute('open'); else d.setAttribute('open',''); });
-    ra.textContent=open?'افتح الشرح كله':'اقفل الشرح كله';
+    ra.textContent=open?'افتح التفاصيل كلها':'اقفل التفاصيل كلها';
   };
   build();
 })();

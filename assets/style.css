@@ -115,3 +115,17 @@ details.ansd .ans{margin-top:10px}
 .figs img{width:100%;display:block;border:1px solid var(--line);border-radius:10px;background:#0a0e14}
 .figs figcaption{font-size:12px;color:var(--dim);margin-top:5px;line-height:1.35}
 .figs.one{grid-template-columns:1fr}
+/* point = question + model answer + details */
+.pt{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:13px 13px 11px;margin:12px 0}
+.pt-q{font-size:16px;font-weight:700;line-height:1.45;color:#fff;margin:0 0 9px}
+.pt-q .qn{display:inline-block;min-width:23px;height:23px;line-height:23px;text-align:center;border-radius:7px;background:#2a2213;color:var(--amber);font-size:12.5px;margin-right:7px;vertical-align:2px}
+.pt-a{font-size:14.8px;line-height:1.68;color:#dfe6f0;background:#111823;border:1px solid #1d2634;border-radius:10px;padding:10px 11px}
+.pt-a b{color:var(--amber2)}
+details.det,details.qs{margin-top:9px}
+details.det>summary,details.qs>summary{list-style:none;display:inline-block;border:1px solid var(--line);background:transparent;border-radius:999px;padding:5px 12px;font-size:12.5px;color:var(--dim);cursor:pointer;font-family:inherit}
+details.det>summary::-webkit-details-marker,details.qs>summary::-webkit-details-marker{display:none}
+details.det[open]>summary,details.qs[open]>summary{color:var(--amber);border-color:#46381b;background:#2a2213}
+.dbody{margin-top:10px;border-top:1px dashed var(--line);padding-top:10px;font-size:14.5px}
+.dbody h3{font-size:15px;margin:12px 0 6px;color:var(--amber2)}
+.dbody h4{font-size:14.5px;margin:10px 0 5px;color:#c9d4e2}
+.dbody .tbl{margin:8px 0}
