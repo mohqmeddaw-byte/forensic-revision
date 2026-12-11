@@ -23,7 +23,7 @@ TPL = """<!doctype html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>@@TITLE@@</title>
-<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/style.css?v=3">
 </head>
 <body>
 <header class="top"><div class="in"><a class="back" href="index.html">‹ الرئيسية</a><div class="ttl">@@AR@@</div></div></header>
@@ -112,7 +112,7 @@ def index_html(secs):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Practical forensic revision 2027 — sec 1 to 10</title>
-<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/style.css?v=3">
 </head>
 <body>
 <div class="wrap">

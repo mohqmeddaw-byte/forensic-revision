@@ -101,7 +101,7 @@ def page(title,ar,en,desc,blocks,back='index.html'):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>%s</title>
-<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/style.css?v=3">
 </head>
 <body>
 <header class="top"><div class="in"><a class="back" href="%s">‹ الرئيسية</a><div class="ttl">%s</div></div></header>
